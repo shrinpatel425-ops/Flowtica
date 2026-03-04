@@ -1,0 +1,42 @@
+.process-section {
+  padding: 120px 20px;
+  background: #f8f9fc;
+  text-align: center;
+}
+
+.process-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.process-badge {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+
+.process-title {
+  font-size: 64px;
+  font-weight: 800;
+  color: #1f2937;
+  line-height: 1.2;
+}
+
+.process-title span {
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.process-subtitle {
+  margin-top: 25px;
+  font-size: 20px;
+  color: #6b7280;
+}

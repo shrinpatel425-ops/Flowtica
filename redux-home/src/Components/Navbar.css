@@ -1,0 +1,135 @@
+/* Reset */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* Wrapper (Fixed Floating Navbar) */
+.navbar-wrapper {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Main Navbar */
+.navbar {
+  position: relative;
+  width: 85%;
+  max-width: 1200px;
+  padding: 15px 40px;
+  border-radius: 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #1877f2;
+}
+
+/* Dropdown Trigger */
+.nav-item {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #1877f2;
+}
+
+/* Start Free Button */
+.start-btn {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Dropdown (Same Width As Navbar) */
+/* Dropdown (Adjusted Size) */
+.dropdown {
+  position: absolute;
+  top: 75px;              /* closer to navbar */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;             /* same width as navbar */
+  max-width: 1000px;      /* same as navbar */
+  
+
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  padding: 20px;          /* reduced padding */
+
+  z-index: 500;
+  animation: fadeDown 0.3s ease;
+}
+
+/* Dropdown Links */
+.dropdown a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  margin-right: 40px;
+  transition: 0.3s;
+}
+
+.dropdown a:hover {
+  color: #1877f2;
+}
+
+/* Animation */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -15px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* Add space below fixed navbar */
+body {
+  padding-top: 120px;
+}
